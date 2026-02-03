@@ -1,0 +1,191 @@
+acc.date,type,operator,fatalities,damage,year
+2022-02-11,Antonov An-2R,Kamchatsky Krechet,2,w/o,2022
+2022-02-24,Antonov An-26,Ukraine Air Force,5,w/o,2022
+2022-02-26,Cessna 208B Grand Caravan,AB Aviation,14,w/o,2022
+2022-03-01,Shaanxi Y-8Q,China Naval Air Force - Unit 92967,11,w/o,2022
+2022-03-21,Boeing 737-89P (WL),China Eastern Airlines,132,w/o,2022
+2022-03-30,Cessna 208 Caravan I,"Skydive Costa d'Argento, lsf Gladwings",1,w/o,2022
+2022-04-13,Cessna 208B Grand Caravan,Gem Air,1,w/o,2022
+2022-04-22,Antonov An-26B-100,Constanta Airlines,1,w/o,2022
+2022-05-11,Viking Air DHC-6 Twin Otter 400,Caverton Helicopters (Cameroun) Ltd.,11,w/o,2022
+2022-05-11,Cessna 208 Caravan I,"LBK Serviço Aéreo Especializado, opf Skydive4Fun",2,sub,2022
+2022-05-29,de Havilland Canada DHC-6 Twin Otter 300,Tara Air,22,w/o,2022
+2022-06-03,Cessna 208B Supervan 900,GoJump Oceanside,1,sub,2022
+2022-06-21,Antonov An-2R,Techservice,2,w/o,2022
+2022-06-22,Learjet 55C,private,6,w/o,2022
+2022-06-24,Ilyushin Il-76MD,Russian Air Force,5,w/o,2022
+2022-07-01,Learjet 35A,Flying America SA,4,w/o,2022
+2022-07-15,Antonov An-2R,private,2,sub,2022
+2022-07-16,Antonov An-12BK,Meridian,8,w/o,2022
+2022-07-29,CASA C-212 Aviocar 200,Rampart Aviation,1,sub,2022
+2022-09-03,Shorts SC.7 Skyvan 3M-400,SkyForce,2,w/o,2022
+2022-09-04,de Havilland Canada DHC-3T Turbine Otter,Friday Harbor Seaplane Tours,10,w/o,2022
+2022-09-04,Cessna 551 Citation II/SP,GG Rent,4,w/o,2022
+2022-09-10,Antonov An-28,TRACEP-Congo Aviation,3,w/o,2022
+2022-09-10,Cessna 208B Grand Caravan,Piquiatuba Táxi Aéreo,1,w/o,2022
+2022-09-20,British Aerospace 3201 Jetstream 32EP,SAETA Peru,1,sub,2022
+2022-10-27,Canadair CL-215-6B11 (CL-415),Vigili del Fuoco,2,w/o,2022
+2022-11-03,Let L-410UVP-E20,Goma Express,3,w/o,2022
+2022-11-06,Cessna 208B Grand Caravan,Aviación Militar Bolivariana,5,w/o,2022
+2022-11-06,ATR 42-500,Precision Air,19,sub,2022
+2022-11-18,Cessna 208B Grand Caravan EX,Raisbeck Engineering,4,w/o,2022
+2022-12-30,Canadair CL-600S Challenger 600,private,2,w/o,2022
+2021-01-09,Cessna 560 Citation V,SX Transport LLC,1,w/o,2021
+2021-01-09,Boeing 737-524 (WL),Sriwijaya Air,62,w/o,2021
+2021-01-12,Harbin Y-12-II,Kenya Air Force - KAF,4,w/o,2021
+2021-02-21,Learjet 45XR,Fuerza Aérea Mexicana,6,w/o,2021
+2021-02-21,Beechcraft B300 King Air 350,Nigerian Air Force - NAF,7,w/o,2021
+2021-03-01,Beechcraft B300 King Air 350i,"Beidahuang General Airlines, opf China Met, Administration",5,w/o,2021
+2021-03-02,Let L-410UVP-E,South Sudan Supreme Airlines,10,w/o,2021
+2021-03-13,Antonov An-26,Kazakhstan Border Guards,4,w/o,2021
+2021-03-20,Cessna 208B Grand Caravan,Aeronav Air Services,2,w/o,2021
+2021-04-20,Learjet 35A,Eletric Power Construção,1,w/o,2021
+2021-05-21,Beechcraft B300 King Air 350i,Nigerian Air Force - NAF,11,w/o,2021
+2021-05-29,Cessna 501 Citation I/SP,JL&GL Productions LP,7,w/o,2021
+2021-06-10,Beechcraft 1900D,Tatmadaw Lei (Myanmar Air Force),12,w/o,2021
+2021-06-16,Let L-410UVP-E,Kin Avia,3,w/o,2021
+2021-06-19,Let L-410UVP-E,DOSAAF,5,w/o,2021
+2021-07-05,IAI 1124A Westwind II,Transenergie Inc,2,w/o,2021
+2021-07-06,Antonov An-26B-100,Kamchatka Aviation Enterprise,28,w/o,2021
+2021-07-08,Douglas DC-3C,ALIANSA Colombia,3,w/o,2021
+2021-07-26,Bombardier CL-600-2B16 Challenger 605,Aeolus Air Charter,6,w/o,2021
+2021-07-26,Cessna 208 Supervan 900,Skydive Binz,1,w/o,2021
+2021-08-14,Beriev Be-200ChS,Russian Navy,8,w/o,2021
+2021-08-17,Ilyushin Il-112V,United Aircraft Corporation,3,w/o,2021
+2021-09-02,Cessna 560XLS+ Citation XLS+,Brook Haven Properties LLC,4,w/o,2021
+2021-09-12,Let L-410UVP-E20,"Aeroservice, opf SiLA - Siberian Light Aviation",4,w/o,2021
+2021-09-14,Beechcraft B200GT King Air 250,CSM Agropecuária,7,w/o,2021
+2021-09-15,de Havilland Canada DHC-6 Twin Otter 300,Rimbun Air,3,w/o,2021
+2021-09-22,Antonov An-26KPA,LPS Flight Checks & Systems,6,w/o,2021
+2021-10-05,Dassault Falcon 20C,Sierra West Airlines,2,w/o,2021
+2021-10-10,Let L-410UVP-E3,DOSAAF,16,w/o,2021
+2021-10-25,Cessna 208 Caravan I,Smart Cakrawala Aviation,1,w/o,2021
+2021-11-02,Antonov An-26,"Optimum Aviation, opf Euro Airlines",5,w/o,2021
+2021-11-03,Antonov An-12BK,Grodno Aircompany,9,w/o,2021
+2021-11-13,Britten-Norman BN-2A-6 Islander,Island Airways,4,w/o,2021
+2021-12-10,Swearingen SA-226AT Merlin IV,Castle Aviation,1,w/o,2021
+2021-12-15,Gulfstream G-IVSP,Helidosa Aviation Group,9,w/o,2021
+2021-12-23,Shorts 360-300,Malu Aviation,5,w/o,2021
+2021-12-27,Learjet 35A,Aeromedevac Air Ambulance,4,w/o,2021
+2020-01-02,Antonov An-12A,Al Quwwat al-Jawwiya As-Sudaniya (Sudanese Air Force),18,w/o,2020
+2020-01-03,Harbin Y-12-II,Sri Lanka Air Force,4,w/o,2020
+2020-01-05,Beechcraft B300 King Air 350,L3 Technologies,2,w/o,2020
+2020-01-08,Boeing 737-8KV (WL),Ukraine International Airlines,176,w/o,2020
+2020-01-23,Cessna S550 Citation S/II,South African Civil Aviation Authority,3,w/o,2020
+2020-01-23,Lockheed EC-130Q Hercules,Coulson Aviation,3,w/o,2020
+2020-01-27,Bombardier E-11A (Global Express),US Air Force (USAF),2,w/o,2020
+2020-02-05,Boeing 737-86J (WL),Pegasus Airlines,3,w/o,2020
+2020-02-08,Cessna 501 Citation I/SP,Remonia Air,4,w/o,2020
+2020-02-20,Beechcraft B200 King Air,"Lauren Engineers & Constructors, Inc.",3,w/o,2020
+2020-03-12,Beechcraft 200 Super King Air,private,2,w/o,2020
+2020-03-13,Cessna 525 CitationJet,Servicios 5250084,2,w/o,2020
+2020-03-17,Cessna 208B Super Cargomaster,Planemasters,1,w/o,2020
+2020-03-29,IAI 1124A Westwind II,Lionair Inc.,8,w/o,2020
+2020-04-19,British Aerospace BAe-125-700A,private,2,w/o,2020
+2020-05-04,Embraer EMB-120RT Brasilia,African Express Airways,6,w/o,2020
+2020-05-05,Learjet 35A,MD Fly,3,w/o,2020
+2020-06-15,Grumman G-1159 Gulfstream II,private,1,w/o,2020
+2020-07-13,Antonov An-2R,Zeus-Avia,2,w/o,2020
+2020-07-15,Beechcraft B300 King Air 350i,Turkish Police,7,w/o,2020
+2020-07-19,Antonov An-2R,Phoenix,6,w/o,2020
+2020-08-07,Boeing 737-8HG (WL),Air India Express,21,w/o,2020
+2020-08-08,Canadair CL-215-1A10,"Aut, Nacional de Emergência e Proteção Civil, opb Babcock",1,w/o,2020
+2020-08-10,Rockwell Sabreliner 75A,private,2,w/o,2020
+2020-08-13,Let L-410UVP-E3,Doren Air Congo,4,w/o,2020
+2020-08-20,Beechcraft 200 Super King Air,Bomac Air,1,w/o,2020
+2020-08-22,Antonov An-26B,"South West Aviation, lsf Skyway Air",9,w/o,2020
+2020-09-23,British Aerospace BAe-125-800A,private,4,w/o,2020
+2020-09-25,Antonov An-26Sh,Ukraine Air Force,26,w/o,2020
+2020-10-29,Gulfstream American G-1159A Gulfstream III,private,3,w/o,2020
+2020-10-31,Cessna AC-208B Combat Caravan,Al Quwwat al Jawwiya al Iraqiya (Iraqi Air Force),2,w/o,2020
+2020-11-09,Rockwell Sabreliner 65,private,1,w/o,2020
+2020-12-09,Antonov An-2R,private,1,w/o,2020
+2020-12-19,British Aerospace BAe-125-700A,private,1,w/o,2020
+2019-01-14,Boeing 707-3J9C,"Saha Air, lsf Islamic Republic of Iran Air Force - IRIAF",15,w/o,2019
+2019-01-21,Aero Modifications AMI DC-3-65TP,Priority Air Charter,2,sub,2019
+2019-01-29,Beechcraft B200 King Air,Guardian Flight,3,w/o,2019
+2019-01-30,Beechcraft 200 Super King Air,Air Tindi,2,w/o,2019
+2019-02-08,Convair C-131B Samaritan,Conquest Air Cargo,1,w/o,2019
+2019-02-23,Boeing 767-375ER (BCF) (WL),"Amazon Air, opb Atlas Air",3,w/o,2019
+2019-02-24,Boeing 737-8E9 (WL),Biman Bangladesh Airlines,1,min,2019
+2019-03-09,Douglas DC-3,LASER Aéreo Colombia,14,w/o,2019
+2019-03-10,Hawker Siddeley HS-125-600A,private,1,w/o,2019
+2019-03-10,Boeing 737 MAX 8,Ethiopian Airlines,157,w/o,2019
+2019-03-18,IAI 1124 Westwind,Sundance Airport FBO LLC,2,w/o,2019
+2019-03-23,Beechcraft B200 Super King Air,Major Blue Air,1,w/o,2019
+2019-04-13,Rockwell Sabreliner 65,Classic Aviation,3,w/o,2019
+2019-04-16,Pilatus Britten-Norman BN-2B-27 Islander,Archipiélagos Servicios Aéreos,6,w/o,2019
+2019-05-05,Canadair CL-600-2B16 Challenger 601-3A,Compañia de Aviación y Logística Empresarial,13,w/o,2019
+2019-05-05,Sukhoi Superjet 100-95B,Aeroflot Russian International Airlines,41,w/o,2019
+2019-05-22,Cessna S550 Citation S/II,private,2,w/o,2019
+2019-05-24,Cessna 560 Citation Encore,Jet Sales LLC,1,w/o,2019
+2019-06-03,Antonov An-32,Indian Air Force - IAF,13,w/o,2019
+2019-06-20,Antonov An-2R,Navigator,1,w/o,2019
+2019-06-27,Antonov An-24RV,Angara Airlines,2,w/o,2019
+2019-06-30,Beechcraft B300 King Air 350i,EE Operations LLC,10,w/o,2019
+2019-07-25,Ilyushin Il-76TD,Europe Air,1,w/o,2019
+2019-07-26,Cessna 208 Caravan 675,Seair Seaplanes,4,w/o,2019
+2019-08-04,Antonov An-2,DOSAAF Tajikistan,1,w/o,2019
+2019-08-06,Cessna 510 Citation Mustang,private,1,w/o,2019
+2019-08-06,Cessna 208B Supervan 900,Alkan Air,2,w/o,2019
+2019-08-30,Antonov An-2R,private,2,w/o,2019
+2019-09-01,Beechcraft B300 King Air 350,Lionair Inc.,9,w/o,2019
+2019-09-02,British Aerospace BAe-125-700A,private,2,w/o,2019
+2019-09-11,Cessna 208 Supervan 900,GoJump,1,w/o,2019
+2019-09-11,Convair CV-440,Ferreteria e Implementos San Francisco,2,w/o,2019
+2019-09-18,Viking Air DHC-6 Twin Otter 400,"Rimbun Air, opb Carpediem Aviation",4,w/o,2019
+2019-09-23,Cessna 208B Grand Caravan EX,Auric Air,2,w/o,2019
+2019-09-24,Cessna 208 Caravan,Department of Royal Rainmaking and Agricultural Aviation,2,w/o,2019
+2019-10-02,Boeing B-17G Flying Fortress,The Collings Foundation,7,w/o,2019
+2019-10-04,Antonov An-12BK,Ukraine Air Alliance,5,sub,2019
+2019-10-10,Antonov An-72,Air Force of the Democratic Republic of the Congo,8,w/o,2019
+2019-10-17,Saab 2000,PenAir - Peninsula Airways,1,sub,2019
+2019-10-26,de Havilland Canada DHC-3T/M601 Turbine Otter,Blue Water Aviation Services,3,w/o,2019
+2019-11-14,Cessna 550 Citation II,José João Abdalla Filho,5,w/o,2019
+2019-12-04,Beechcraft 200 Super King Air,private,2,w/o,2019
+2019-12-09,Lockheed C-130H Hercules,Fuerza Aérea de Chile,38,w/o,2019
+2019-12-09,Cessna 208B Super Cargomaster,Martinaire,1,w/o,2019
+2019-12-19,Beechcraft A100 King Air,Representaciones Aero3,9,w/o,2019
+2019-12-24,Cessna 208B Grand Caravan,Calafia Airlines,2,w/o,2019
+2019-12-27,Fokker 100,Bek Air,12,w/o,2019
+2018-01-17,IPTN/CASA CN-235M-100,Türk Hava Kuvvetleri (Turkish Air Force),3,w/o,2018
+2018-01-29,Shaanxi Y-8GX-3,People's Liberation Army - Air Force - PLAAF,12,w/o,2018
+2018-02-11,Antonov An-148-100B,Saratov Airlines,71,w/o,2018
+2018-02-18,ATR 72-212,Iran Aseman Airlines,66,w/o,2018
+2018-03-06,Antonov An-26,Russian Air Force,39,w/o,2018
+2018-03-11,Bombardier CL-600-2B16 Challenger 604,MC Aviation,11,w/o,2018
+2018-03-12,de Havilland Canada DHC-8-402Q Dash 8,US-Bangla Airlines,51,w/o,2018
+2018-03-14,Boeing 777-31HER,Emirates,1,non,2018
+2018-04-11,Ilyushin Il-76TD,Al Quwwat al-Jawwiya al-Jaza'eriya,257,w/o,2018
+2018-04-15,Cessna 525 CitationJet,private,1,w/o,2018
+2018-04-17,Boeing 737-7H4 (WL),Southwest Airlines,1,sub,2018
+2018-04-29,Lockheed L-100-30 Hercules,Libyan Air Force,3,w/o,2018
+2018-05-02,Beechcraft C99 Commuter,Servicio Aéreo de Policia,4,w/o,2018
+2018-05-02,Lockheed WC-130H Hercules,United States Air Force - USAF,9,w/o,2018
+2018-05-13,Cessna 208B Grand Caravan,"Irish Parachute Club, lsf Parachuting Caravan Leasing",2,w/o,2018
+2018-05-15,Cessna 208B Grand Caravan,private,2,w/o,2018
+2018-05-16,Cessna 208B Grand Caravan,Makalu Air,2,w/o,2018
+2018-05-18,Boeing 737-201 Advanced,"Cubana de Aviación, lsf Global Air",112,w/o,2018
+2018-06-03,Lockheed C-130H Hercules,Al Quwwat al-Jawwiya al-Jaza'eriya,1,w/o,2018
+2018-06-05,Cessna 208B Grand Caravan,Fly-SAX,10,w/o,2018
+2018-06-24,Let L-410UVP,Eagle Air (Guinea),4,w/o,2018
+2018-07-10,Convair CV-340,Rovos Air,1,w/o,2018
+2018-07-27,Antonov An-2R,Air Kasai,5,w/o,2018
+2018-08-04,Junkers Ju-52/3mg4e,Ju-Air,20,w/o,2018
+2018-08-10,de Havilland Canada DHC-8-402Q Dash 8,"Horizon Air, opf Alaska Airlines",1,w/o,2018
+2018-08-13,Cessna 525 CitationJet,Vancon Holdings,1,w/o,2018
+2018-08-30,de Havilland Canada DHC-6 Twin Otter 300,Ethiopian Air Force,18,w/o,2018
+2018-09-09,Let L-410UVP,"South West Aviation, lsf Slav-Air",20,w/o,2018
+2018-09-17,Ilyushin Il-20M,Russian Air Force,15,w/o,2018
+2018-09-25,Beechcraft 200 Super King Air,Kalitta Charters,1,w/o,2018
+2018-09-27,Cessna 208B Supervan 900,CGG Aviation Australia,1,w/o,2018
+2018-09-27,Dassault Falcon 50,Air America Flight Services,2,sub,2018
+2018-09-28,Boeing 737-8BK (WL),Air Niugini,1,sub,2018
+2018-10-29,Boeing 737 MAX 8,Lion Air,189,w/o,2018
+2018-11-09,Boeing 757-23N,Fly Jamaica Airways,1,sub,2018
+2018-11-26,Cessna 525 Citation M2,ARG Ltda.,4,w/o,2018
+2018-11-30,Cessna 525A CitationJet CJ2+,Estoair LLC,3,w/o,2018
+2018-12-06,Lockheed Martin KC-130J,United States Marine Corps,5,w/o,2018
+2018-12-08,Pilatus Britten-Norman BN-2A-20 Islander,Par-Avion,1,w/o,2018
+2018-12-20,Antonov An-26B,Gomair,7,w/o,2018
+2018-12-20,Cessna 560 Citation V,Chen Aircrafts LLC,4,w/o,2018
